@@ -50,7 +50,7 @@
       "tag": "warp-masque-001",
       "protocol": "masque",
       "settings": {
-        "address": "162.159.198.10",
+        "address": "162.159.198.80",
         "port": 443,
         "remoteDNS": [
           "1.1.1.1",
@@ -61,11 +61,11 @@
         "method": "masque",
         "masqueSettings": {
           "warp": {
-            "privateKey": "MHcCAQEEIG7iHN8gi815EE9DcvIKa5WXDpTFwC9wfO5X4wYhuTSOoAoGCCqGSM49AwEHoUQDQgAEIByhQ3pI43DqaCE+RkzuiBHRAjqhw0ErBRvzCT5Ea++2jRa1c6efUy4lByF88C0qj+erL8JvyIu/IykHYDdM8A==",
+            "privateKey": "MHcCAQEEILErQC4pkg9YwTW5OUrqqxqenu65Y8Uwz1LukCv8FfPjoAoGCCqGSM49AwEHoUQDQgAEO0ru0ZXpp/pv4GEQOPqmFo3gukQj7kSsTrq++f4aWSuq2bB85IO1zQ7FZyIvaBRRbz/bxzX3RXWnmfnWsbOMMw==",
             "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
             "address": [
               "172.16.0.2/32",
-              "2606:4700:110:81c2:ed3f:4d0c:8527:5ba7/128"
+              "2606:4700:110:8f5b:5f6f:e6a:7eaa:8a47/128"
             ]
           }
         },
@@ -109,11 +109,11 @@
         "method": "masque",
         "masqueSettings": {
           "warp": {
-            "privateKey": "MHcCAQEEIG7iHN8gi815EE9DcvIKa5WXDpTFwC9wfO5X4wYhuTSOoAoGCCqGSM49AwEHoUQDQgAEIByhQ3pI43DqaCE+RkzuiBHRAjqhw0ErBRvzCT5Ea++2jRa1c6efUy4lByF88C0qj+erL8JvyIu/IykHYDdM8A==",
+            "privateKey": "MHcCAQEEILErQC4pkg9YwTW5OUrqqxqenu65Y8Uwz1LukCv8FfPjoAoGCCqGSM49AwEHoUQDQgAEO0ru0ZXpp/pv4GEQOPqmFo3gukQj7kSsTrq++f4aWSuq2bB85IO1zQ7FZyIvaBRRbz/bxzX3RXWnmfnWsbOMMw==",
             "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==",
             "address": [
               "172.16.0.2/32",
-              "2606:4700:110:81c2:ed3f:4d0c:8527:5ba7/128"
+              "2606:4700:110:8f5b:5f6f:e6a:7eaa:8a47/128"
             ]
           }
         },
